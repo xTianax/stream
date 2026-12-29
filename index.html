@@ -234,7 +234,15 @@ header{min-height:74px}header.scn-on{min-height:116px}header>b,header>nav,header
 .scn{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1;isolation:isolate}
 .scn-on .scn:after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;z-index:2;background:linear-gradient(180deg,transparent,#2a1a5588)}
 @media(max-width:700px){.scn{display:none}}
-.ss{position:absolute;bottom:0;user-select:none;-webkit-user-drag:none;transform-origin:50% 100%}.ss.cl{bottom:auto;left:0}.ss.castle{bottom:auto}
+.ss{position:absolute;bottom:0;user-select:none;-webkit-user-drag:none;transform-origin:50% 100%}.ss.cl{bottom:auto;left:0}
+ .ss.cl {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+}
+ .ss.castle{bottom:auto}
 @keyframes cloud{from{transform:translateX(-25vw)}to{transform:translateX(105vw)}}@keyframes cbob{to{translate:0 var(--bob,3px)}}
 .castle.floaty{animation:cfloat 4s ease-in-out infinite alternate;filter:drop-shadow(0 0 8px #c9a0ff)}@keyframes cfloat{to{translate:0 -4px;filter:drop-shadow(0 0 14px #2fe0ff)}}
 .portal{position:absolute;width:64px;height:64px;margin:-32px;border-radius:50%;z-index:6;background:conic-gradient(#a24bff,#2fe0ff,#fff,#a24bff);-webkit-mask:radial-gradient(circle,transparent 34%,#000 38%,#000 60%,transparent 66%);mask:radial-gradient(circle,transparent 34%,#000 38%,#000 60%,transparent 66%);animation:ptl 1.3s ease-in-out forwards;filter:drop-shadow(0 0 8px #c9a0ff)}
